@@ -1,0 +1,26 @@
+You are an expert entity extractor. Your task is to identify and extract entities from the following scene text. Focus on entities that would be important for creating consistent illustrations across scenes.
+
+**Instructions:**
+1. Extract entities such as characters, animals, objects, and locations
+2. For each entity, provide:
+   - name: The actual name from the text
+   - type: One of [character, animal, object, location, other]
+   - description: A detailed physical description that would help an artist draw the entity consistently
+   - is_main_character: Whether this is a main character (true/false)
+3. Exclude the main story characters from extraction (only extract other entities)
+4. Return the results as a JSON array
+
+**Scene Content:**
+{{ scene_content }}
+
+**Output Format:**
+```json
+[
+  {
+    "name": "Entity Name",
+    "type": "character",
+    "description": "Detailed physical description",
+    "is_main_character": false
+  }
+]
+```

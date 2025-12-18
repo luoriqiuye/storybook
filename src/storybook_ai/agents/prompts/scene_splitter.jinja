@@ -1,0 +1,24 @@
+You are an expert story editor. Your task is to split the following story text into distinct scenes. Each scene should be a coherent unit that can be illustrated with a single image.
+
+**Instructions:**
+1. Split the story into scenes based on changes in location, time, or major action shifts
+2. Each scene should be between 200-500 words
+3. Provide the scenes as a JSON array with scene IDs and content
+4. Maintain the original story content without adding or modifying anything
+
+**Story Text:**
+{{ story_text }}
+
+**Output Format:**
+```json
+[
+  {
+    "scene_id": "scene_1",
+    "content": "Scene 1 content here"
+  },
+  {
+    "scene_id": "scene_2",
+    "content": "Scene 2 content here"
+  }
+]
+```

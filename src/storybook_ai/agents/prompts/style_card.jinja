@@ -1,0 +1,25 @@
+You are a professional art director. Your task is to create a style card that defines the visual style for illustrating the following story.
+
+**Instructions:**
+1. Analyze the story's tone, setting, and themes to determine appropriate styles
+2. Create a single style card with:
+   - id: A unique style card ID
+   - title: A descriptive title for the style
+   - description: A detailed explanation of the visual style
+   - color_palette: An array of 4-6 hex color codes that match the style
+   - artistic_influences: An array of 2-3 artists or styles that inspire this look
+3. Return the result as a JSON object
+
+**Story Text:**
+{{ story_text }}
+
+**Output Format:**
+```json
+{
+  "id": "style_1",
+  "title": "Whimsical Watercolor",
+  "description": "Soft, vibrant watercolor illustrations with gentle outlines and dreamy backgrounds.",
+  "color_palette": ["#FFB6C1", "#87CEEB", "#98FB98", "#F0E68C"],
+  "artistic_influences": ["Beatrix Potter", "Eric Carle"]
+}
+```
